@@ -1,0 +1,126 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Promise Trade AI Marketplace</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+header {
+  background: #111;
+  padding: 30px 15px;
+  text-align: center;
+  border-bottom: 2px solid gold;
+}
+h1, h2 { color: gold; }
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+.hero p { color: #ccc; }
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 22px;
+  padding: 25px;
+}
+.card {
+  background: #171717;
+  border: 1px solid #b99a42;
+  border-radius: 12px;
+  padding: 25px;
+  width: 290px;
+  text-align: center;
+}
+.price {
+  color: gold;
+  font-size: 27px;
+  font-weight: bold;
+}
+button {
+  background: gold;
+  color: black;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #aaa;
+}
+.notice {
+  color: #ddd;
+  text-align: center;
+  padding: 15px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>PROMISE TRADE AI</h1>
+  <h2>MARKETPLACE</h2>
+  <p>Trade Ideas. Build the Future.</p>
+</header>
+
+<section class="hero">
+  <h2>Welcome to Our Digital Store</h2>
+  <p>Discover website templates, programming code and digital tools.</p>
+  <button onclick="document.getElementById('products').scrollIntoView()">
+    Explore Products
+  </button>
+</section>
+
+<section class="products" id="products">
+
+  <div class="card">
+    <h2>Gold Business Website</h2>
+    <p>A stylish black-and-gold website template for businesses.</p>
+    <p class="price">K50</p>
+    <button onclick="alert('This product is being prepared. Checkout will open when secure payments are ready.')">
+      Coming Soon
+    </button>
+  </div>
+
+  <div class="card">
+    <h2>Gaming Website Template</h2>
+    <p>A modern website design for gaming projects.</p>
+    <p class="price">K75</p>
+    <button onclick="alert('Coming soon!')">
+      Coming Soon
+    </button>
+  </div>
+
+  <div class="card">
+    <h2>Business Website Pro</h2>
+    <p>A premium design for professional businesses.</p>
+    <p class="price">K100</p>
+    <button onclick="alert('Coming soon!')">
+      Coming Soon
+    </button>
+  </div>
+
+</section>
+
+<p class="notice">
+  Secure payments and digital delivery are coming soon.
+</p>
+
+<footer>
+  <p>© 2026 Promise Trade AI Marketplace</p>
+  <p>Digital products. Creative possibilities.</p>
+</footer>
+
+</body>
+</html>
